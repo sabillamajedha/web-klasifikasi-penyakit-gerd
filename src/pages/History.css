@@ -1,0 +1,12 @@
+.history-page { max-width: 1100px; margin: auto; padding: 55px 25px 80px; }
+.history-page h1 { font-size: 34px; font-weight: 800; letter-spacing: -1px; }
+.history-page > p { margin-top: 8px; color: #64748b; font-size: 14px; }
+.delete-btn { margin-top: 15px; background: #fef2f2; color: #dc2626; border: none; padding: 8px 16px; border-radius: 10px; font-size: 12px; font-weight: 700; cursor: pointer; }
+.delete-btn:hover { background: #fee2e2; }
+.export-btn { margin-top: 15px; background: #ccfbf1; color: #0f766e; border: none; padding: 8px 16px; border-radius: 10px; font-size: 12px; font-weight: 700; cursor: pointer; }
+.export-btn:hover { background: #99f6e4; }
+
+@media (max-width: 600px) {
+  .history-page { padding: 35px 15px 60px; }
+  .history-page h1 { font-size: 26px; }
+}

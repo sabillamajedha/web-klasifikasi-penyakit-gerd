@@ -1,0 +1,42 @@
+.classify-button {
+  width: 100%;
+  margin-top: 30px;
+  padding: 14px 20px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #0d9488, #14b8a6);
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  transition: 0.25s ease;
+  box-shadow: 0 8px 20px rgba(13, 148, 136, 0.25);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.classify-button:hover { transform: translateY(-2px); box-shadow: 0 12px 26px rgba(13, 148, 136, 0.35); }
+.classify-button:active { transform: translateY(0); }
+
+.badge { display: inline-flex; align-items: center; padding: 5px 11px; border-radius: 20px; font-size: 10.5px; font-weight: 700; }
+.badge-success { background: #ccfbf1; color: #0f766e; }
+.badge-warning { background: #fef3c7; color: #b45309; }
+
+.data-table {
+  width: 100%;
+  margin-top: 30px;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #e6efec;
+  box-shadow: 0 4px 20px rgba(15, 60, 55, 0.04);
+}
+.data-table th { padding: 14px; background: #f0f7f5; color: #475569; text-align: left; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; }
+.data-table td { padding: 14px; border-top: 1px solid #eef4f2; color: #64748b; font-size: 13px; }
+.data-table tbody tr:hover { background: #f8fbfa; }
+
+@media (max-width: 600px) {
+  .data-table { display: block; overflow-x: auto; white-space: nowrap; }
+}
